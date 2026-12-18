@@ -1,16 +1,13 @@
-## Hi there 👋
+# Yo, I'm FranklinMeghan654 🍃
 
-<!--
-**FranklinMeghan654/FranklinMeghan654** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · Exploring compilers and runtimes
 
-Here are some ideas to get you started:
+Hey — Security researcher • Swift & iOS • speaks Czech • kernel hacking & pixel art 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Curious about:** performance, type systems and APIs
+
+**Tech I use:** JavaScript & Node.js, Go & PostgreSQL, C & Linux, Rust & WebAssembly, Elixir
+
+**Away from the keyboard:** Into electronics and drums. Collecting hobbies faster than time.
+
+That's all for now — have a great day.
